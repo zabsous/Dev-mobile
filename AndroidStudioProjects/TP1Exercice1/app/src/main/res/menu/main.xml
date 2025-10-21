@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/charge_todolist"
+        android:title="@string/reset_todolist"
+        />
+    <item
+        android:id="@+id/add_new_task"
+        android:title="@string/add_new_task" />
+</menu>

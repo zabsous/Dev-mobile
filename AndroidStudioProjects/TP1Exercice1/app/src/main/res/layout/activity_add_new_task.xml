@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".MainActivity"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    >
+
+    <EditText
+        android:id="@+id/et_taskName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints=""
+        android:hint="@string/et_taskName"
+        android:inputType="text"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/t_priority"
+        android:textSize="20sp"/>
+
+    <LinearLayout
+        android:id="@+id/ll_priority"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal"
+        android:layout_gravity="center">
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            >
+            <TextView
+                android:id="@+id/v_high"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/red"
+                android:text="@string/t_high"
+                android:textColor="@color/black"
+                android:gravity="center"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+            <RadioButton
+                android:id="@+id/rb_high"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:tag="1"/>
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            >
+            <TextView
+                android:id="@+id/v_medium"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/orange"
+                android:gravity="center"
+                android:textSize="18sp"
+                android:textColor="@color/black"
+                android:text="@string/t_medium"
+                android:textStyle="bold"/>
+
+            <RadioButton
+                android:id="@+id/rb_medium"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:tag="2"/>
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1">
+            <TextView
+                android:id="@+id/v_low"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/beige"
+                android:gravity="center"
+                android:textSize="18sp"
+                android:textColor="@color/black"
+                android:text="@string/t_low"
+                android:textStyle="bold"/>
+            <RadioButton
+                android:id="@+id/rb_low"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:tag="3"/>
+        </FrameLayout>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/b_addTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/b_addtask"
+        android:textSize="20sp"
+        android:background="@color/purple"
+        android:textColor="#FFFFFFFF"/>
+
+    <Button
+        android:id="@+id/b_canceltask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/b_canceltask"
+        android:textSize="20sp"
+        android:background="@color/purple"
+        android:textColor="#FFFFFFFF"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

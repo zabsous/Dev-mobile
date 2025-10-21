@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TO DO LIST</string>
+    <string name="et_taskName">Task name</string>
+    <string name="t_priority">Priority</string>
+    <string name="t_high">HIGH</string>
+    <string name="t_medium">MEDIUM</string>
+    <string name="t_low">LOW</string>
+    <string name="b_addtask">ADD</string>
+    <string name="b_canceltask">CANCEL</string>
+    <string name="reset_todolist">Reset TodoList</string>
+    <string name="add_new_task">Add New Task</string>
+</resources>
